@@ -1,6 +1,6 @@
 <p align="center">
   <a href=https://www.yamahamotorsports.com>
-    <img src='./images/y2.jpg' alt='yamaha logo blue'/>
+    <img src='./img/y2.jpg' alt='yamaha logo blue'/>
   </a>
 </p>
 
@@ -12,7 +12,6 @@
 
 Created to be used via the Yamaha/YDS Extension Pack for the YDS Dev Team. As committed, `package.json` declares only the template `yds-core.helloWorld` command.
 
-![Download Yamaha Extension Pack](images/downloadYamaha.gif)
 
 ## Introduction
 
